@@ -1,0 +1,138 @@
+*{
+	margin-top: 0;
+}
+
+body{
+  margin: 0;
+}
+
+.box{
+  border: 3px solid white;
+  width: auto;
+  height: 3000px;
+  background-color: whitesmoke;
+  border-radius: 5px;
+  color: black;
+  }
+
+.top{
+  background-color: #129538;
+  width: auto;
+  height: 132px;
+  border-radius: 5px 5px 0px 0px ;
+}
+
+.top img{
+  margin-left: 640px;
+  width: 130px;
+}
+
+.box-menu{
+  width: auto;
+  height: 10px;
+  background-color: white;
+}
+
+.menu{
+  justify-content: center;
+  display: flex;
+  text-align: center;
+  width: auto;
+  height: 100px;
+  background-color: rgb(197, 0, 0);
+}
+
+.menu a{
+  color: white;
+  text-decoration: none;
+  font-size: 30px;
+  padding: 20px;
+}
+
+.menu :hover{
+  color: #129538;
+  background: white;
+  text-decoration: none;
+}
+
+
+.news-container {
+  display: flex;
+  justify-content: space-between;
+}
+
+.news1{
+  margin-left: 10px;
+  margin-top: 10px;
+  width: 300px;
+  height: 880px;
+  border-radius: 5px;
+  background-color: #129538;
+}
+
+.news-right {
+  margin-right: 10px;
+}
+
+.news1 h1{
+  font-size: 40px;
+  padding-top: 20px;
+  color: white;
+  text-align: center;
+}
+
+.box-news{
+  margin-left: 10px;
+  margin-right: 10px;
+  width: auto;
+  height: 775px;
+  background-color: white;
+  border-radius: 5px;
+}
+
+.box-news h2{
+  padding-top: 10px;
+  text-align: center;
+}
+
+.news img{
+  margin-bottom: 10px;
+  margin-left: 12px;
+  border: 3px solid rgb(255, 200, 18);
+  width: 250px;
+}
+
+.container-oferta{
+  margin-top: 10px;
+  background-color: rgb(255, 255, 255);
+  border: #129538 solid 3px;
+  height: 100px;
+  width: 800px;
+  border-radius: 5px;
+}
+
+.container-oferta h1{
+  font-size: 70px;
+  margin-top: 10px;
+  text-align: center;
+  color: rgb(197, 0, 0) ;
+}
+
+.box-oferta{
+  height: 300px;
+
+}
+
+.produto{
+  border-radius: 6px;
+  margin-left: 50px;
+  height: 300px;
+  width: 200px;
+}
+
+#gelo{
+  margin-left: 30px;
+}
+#gelo img{
+  width: 180px;
+}
