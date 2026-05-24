@@ -8,79 +8,180 @@
 
 	<link rel="stylesheet" type="text/css" href="style.css">
 	<link rel="icon" href="imagens/favicon.png" type="image/png">
+	<link rel="stylesheet" href="css/bootstrap.min.css">
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
 </head>
 
-<body>
-	 <div class="box">
-		<div class="top">
-			<img src="imagens/logo.png" alt="Logo do Mercado Zé Português">
-		 </div>
+<body style="background-color: rgb(197, 0, 0);">
+	 <div style="background-color:  #129538;" class="container-fluid">
+		<div id="logo">
+			<img src="imagens/logo.png" alt="logo-mercadozeportugues">
+		</div>
+	 </div>
 
-		 <div class="box-menu"></div>
-
-			<div class="menu">
-				<a href="#">Home</a>
-				<a href="#">Ofertas</a>
-				<a href="#">Produtos</a>
-				<a href="#">Contato</a>
+		<div style="background-color: rgb(255, 255, 255);" class="container-fluid">
+			<div id="box-navigation">
+				<ul style=" list-style-type: none; " id="nav">
+					<li> <a href="index.html">Home</a></li>
+					<li> <a href="shop.html">Shop</a></li>
+					<li> <a href="sobre.html">Sobre</a></li>
+					<li> <a href="contato.html">Contato</a></li>
+				</ul>
 			</div>
-			<div class="box-menu"></div>
+		</div>
 
-			<div class="news-container">
-				<div class="news1">
-					<h1>Notícias</h1>
-					<div class="box-news">
-						<h2>Pastel e Caldo de Cana</h2>
-						<div class="news">
-							<img src="imagens/caldo-de-cana.jpg" alt="caldo de cana">
-						</div>
-						<h2>Feirinha</h2>
-						<div class="news">
-							<img src="imagens/feirinha.jpg" alt="feirinha">
-						</div>
-					</div>
+
+
+	<div style="background-color: white; border-radius: 100px;"  class="container">
+
+  <div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+
+    <div class="carousel-inner">
+
+      <!-- SLIDE 1-->
+      <div class="carousel-item active">
+
+        <div class="carousel-box">
+
+          <!-- TEXTO -->
+          <div>
+            <span style="font-size: 30px;">Frutas e Verduras</span>
+            <h3>Descontos Imperdíveis</h3>
+            <button class="btn btn-warning">Compre Aqui</button>
+          </div>
+
+          <!-- IMAGEM -->
+          <img src="imagens/frutas-e-verduras.png" style="width: 300px;">
+
+        </div>
+
+      </div>
+
+	  <!-- SLIDE 2-->
+	  <div class="carousel-item">
+
+        <div class="carousel-box">
+
+          <!-- TEXTO -->
+          <div>
+            <span style="font-size: 25px;">Temperos e Condimentos</span>
+            <h3>Vários tipos</h3>
+            <button class="btn btn-warning">Compre Aqui</button>
+          </div>
+
+          <!-- IMAGEM -->
+          <img src="imagens/temperos.png" style="width: 300px;">
+
+        </div>
+
+      </div>
+	<!-- SLIDE 3-->
+	  <div class="carousel-item">
+
+        <div class="carousel-box">
+
+          <!-- TEXTO -->
+          <div>
+            <span style="font-size: 20px;">Saco de Gelo</span>
+            <h3>Escama e Filtrado</h3>
+            <button class="btn btn-warning">Compre Aqui</button>
+          </div>
+
+          <!-- IMAGEM -->
+          <img src="imagens/gelo.png" style="width: 300px;">
+
+        </div>
+
+      </div>
+
+	  
+
+    </div>
+
+  </div>
+
+</div>
+
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+
+</div>
+
+	<div style="color: white; font-weight: bold; text-align: center; font-size: 50px; margin-top: 20px; margin-bottom: 20px;">OFERTAS DA SEMANA</div>
+
+	<div class="container" style="margin-bottom: 100px;">
+		
+		<div id="box-products">
+			<div class="products">
+				<div class="box-img">
+					<img style="width: 100px;" src="imagens/omo.jpg" alt="">
 				</div>
 
-					<div class="container-oferta">
-						<h1>OFERTAS DA SEMANA</h1>
-
-						<div class="box-oferta">
-
-							<div class="produto">
-
-									<div class="img-box">
-									
-								</div>
-
-							</div>
-
-						</div>
-
-					</div>
-
-
-				<div class="news1 news-right">
-					<h1>Notícias</h1>
-					<div class="box-news">
-						<h2>Padaria</h2>
-						<div class="news">
-							<img src="imagens/pao.jpg" alt="pao">
-						</div>
-						<h2>Domingo</h2>
-						<div class="news">
-							<img src="imagens/frango.jpg" alt="frango">
-						</div>
-
-						<h2>Temos Gelo</h2>
-						<div class="news">
-							<div id="gelo">
-							<img src="imagens/geloo.jpg" alt="gelo">
-							</div>
-						</div>
-					</div>
+				<div class="name">
+					<p>OMO 5L</p>
+					<h1>R$ 54,99</h1>
+					<button>Comprar</button>
 				</div>
 			</div>
-		 </div>
-</body>
+
+			<div class="products">
+				<div class="box-img">
+					<img style="width: 179px;" src="imagens/detergente.jpg" alt="">
+				</div>
+
+				<div class="name">
+					<p>Detergente YPE 500ML</p>
+					<h1>R$ 3,09</h1>
+					<button>Comprar</button>
+				</div>
+			</div>
+
+			<div class="products">
+				<div class="box-img">
+					<img style="width: 200px;" src="imagens/biscoito.png" alt="">
+				</div>
+
+				<div class="name">
+					<p>Club Social 144G</p>
+					<h1>R$ 6,49</h1>
+					<button>Comprar</button>
+				</div>
+
+			</div>
+
+			<div class="products">
+				<div class="box-img">
+					<img style="width: 200px;" src="imagens/carne.jpg" alt="">
+				</div>
+
+				<div class="name">
+					<p>Carne Bov KG</p>
+					<h1>R$ 38,95</h1>
+					<button>Comprar</button>
+				</div>
+			</div>
+
+		</div>
+		
+	</div>
+
+	 <footer>
+        <div class="container-fluid footer-bg">
+            <div class="container">
+                
+            </div>
+        </div>
+    </footer>
+
+
+	
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
 </html>
 

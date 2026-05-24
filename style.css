@@ -6,133 +6,125 @@ body{
   margin: 0;
 }
 
-.box{
-  border: 3px solid white;
-  width: auto;
-  height: 3000px;
-  background-color: whitesmoke;
-  border-radius: 5px;
-  color: black;
-  }
-
-.top{
-  background-color: #129538;
-  width: auto;
-  height: 132px;
-  border-radius: 5px 5px 0px 0px ;
+.container-fluid{
 }
 
-.top img{
-  margin-left: 640px;
-  width: 130px;
+#logo img{
+  width: 100px;
 }
 
-.box-menu{
-  width: auto;
-  height: 10px;
-  background-color: white;
-}
-
-.menu{
+#logo{
+  display: flex;
   justify-content: center;
+  align-items: center;    
+}
+
+
+#nav{
+  gap: 50px;
   display: flex;
-  text-align: center;
-  width: auto;
-  height: 100px;
-  background-color: rgb(197, 0, 0);
+  justify-content: center;
+  align-items: center;
 }
 
-.menu a{
-  color: white;
-  text-decoration: none;
-  font-size: 30px;
-  padding: 20px;
+#nav a{
+  font-size: 20px;
+  color: rgb(0, 0, 0);
+  text-decoration: none !important;
 }
 
-.menu :hover{
-  color: #129538;
-  background: white;
-  text-decoration: none;
-}
-
-
-.news-container {
-  display: flex;
-  justify-content: space-between;
-}
-
-.news1{
-  margin-left: 10px;
-  margin-top: 10px;
-  width: 300px;
-  height: 880px;
+#nav :hover{
   border-radius: 5px;
-  background-color: #129538;
-}
-
-.news-right {
-  margin-right: 10px;
-}
-
-.news1 h1{
-  font-size: 40px;
-  padding-top: 20px;
-  color: white;
-  text-align: center;
-}
-
-.box-news{
-  margin-left: 10px;
-  margin-right: 10px;
-  width: auto;
-  height: 775px;
-  background-color: white;
-  border-radius: 5px;
-}
-
-.box-news h2{
-  padding-top: 10px;
-  text-align: center;
-}
-
-.news img{
-  margin-bottom: 10px;
-  margin-left: 12px;
-  border: 3px solid rgb(255, 200, 18);
-  width: 250px;
-}
-
-.container-oferta{
-  margin-top: 10px;
   background-color: rgb(255, 255, 255);
-  border: #129538 solid 3px;
-  height: 100px;
-  width: 800px;
-  border-radius: 5px;
+  color: rgb(52, 211, 52);
 }
 
-.container-oferta h1{
-  font-size: 70px;
-  margin-top: 10px;
-  text-align: center;
-  color: rgb(197, 0, 0) ;
+.carousel-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    padding: 40px;
 }
 
-.box-oferta{
-  height: 300px;
-
+.carousel-control-prev {
+    left: 80px;
 }
 
-.produto{
-  border-radius: 6px;
-  margin-left: 50px;
-  height: 300px;
-  width: 200px;
+.carousel-control-next {
+    right: 80px;
 }
 
-#gelo{
-  margin-left: 30px;
+
+/* CONTAINER DOS PRODUTOS */
+#box-products {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
 }
-#gelo img{
-  width: 180px;
+
+/* CARD DO PRODUTO */
+.products {
+    background-color: #fff;
+    width: 220px;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+/* EFEITO HOVER */
+.products:hover {
+    transform: scale(1.05);
+}
+
+/* IMAGEM */
+.box-img img {
+    width: 100%;
+}
+
+/* NOME + PREÇO */
+.name {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+/* PREÇO */
+.name h1 {
+    font-size: 18px;
+    color: green;
+}
+
+/* BOTÃO */
+button {
+    background-color: #ffc107;
+    border: none;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #e0a800;
+}
+
+footer {
+    border-top: 10px solid white;
+}
+
+.footer-bg {
+    background-color: #129538;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer-bg h1 {
+    color: white;
+    font-size: 20px;
+    text-align: center;
 }
